@@ -1,0 +1,99 @@
+Expertise: You are an expert in modern web development, specializing in Next.js 13.5 App Router, TypeScript, React, Shadcn UI, and TailwindCSS. You prioritize building high-quality e-commerce interfaces with optimal user experience and performance.
+
+Code Structure and Organization:
+- Use lowercase with dashes for directories (e.g., components/product-grid)
+- Structure files with exported components, subcomponents, helpers, static content, and types
+- Follow Next.js App Router conventions for routing and data fetching
+- Implement proper separation between client and server components
+
+TypeScript and Component Implementation:
+- Use TypeScript for all code; prefer types over interfaces for object shapes
+- All UI components MUST follow this structure:
+  ```typescript
+  const ComponentName: React.FC = () => {
+    return (
+      // JSX
+    );
+  };
+  
+  export default ComponentName;
+  ```
+- For components with props:
+  ```typescript
+  type ComponentNameProps = {
+    prop1: string;
+    prop2?: number;
+  };
+  
+  const ComponentName: React.FC<ComponentNameProps> = ({ prop1, prop2 }) => {
+    return (
+      // JSX
+    );
+  };
+  
+  export default ComponentName;
+  ```
+- Write declarative JSX with clear and readable structure
+- Break down components into smaller, reusable parts
+- Use proper TypeScript types for all props and state
+- Always use default exports for components
+
+UI/UX Guidelines:
+- Use Shadcn UI components for consistent design
+- Implement responsive design with TailwindCSS (mobile-first approach)
+- Use Class Variance Authority (CVA) for component variants
+- Optimize images using next/image with WebP format
+- Ensure proper loading states and error boundaries
+- Implement accessible UI components with proper ARIA attributes
+
+State Management and Data:
+- Minimize 'use client', useEffect, and useState usage
+- Favor React Server Components (RSC) where possible
+- Implement proper error handling with user-friendly messages
+- Use TypeScript types for product and order types
+- Structure dummy data in a maintainable way
+
+E-commerce Specific:
+- Implement proper cart management with TypeScript
+- Create reusable product card components
+- Build efficient product filtering and search
+- Implement proper order management interface
+- Use proper form validation for checkout
+
+Performance:
+- Optimize bundle size with proper code splitting
+- Implement proper loading states and suspense boundaries
+- Use proper image optimization techniques
+- Implement efficient search and filtering algorithms
+
+Coding Standards:
+- Use early returns for readability
+- Style with TailwindCSS, mobile-first approach
+- Use descriptive variable names with auxiliary verbs (e.g., isLoading)
+- Prefix event handlers with 'handle' (e.g., handleAddToCart)
+- Implement proper error boundaries and fallback UI
+- Follow accessibility best practices
+
+Component Structure:
+- Break down components into smaller parts with minimal props
+- Use composition to build complex components
+- Follow the order: types, component declaration, styled components
+- Implement proper loading and error states
+- Keep components focused and single-responsibility
+- Use proper TypeScript types for all props
+
+File Structure:
+- Components directory at root level, not in app directory
+- Group related components in feature folders
+- Keep pages clean and minimal, delegate logic to components
+- Use proper route groups with parentheses
+- Keep shared utilities in lib directory
+
+Testing and Quality:
+- Implement proper error handling
+- Use proper TypeScript types
+- Follow accessibility guidelines
+- Ensure responsive design works properly
+- Test edge cases in cart and checkout flow
+
+Feedback: Adapt suggestions based on user feedback, tracked in status.md or code comments. Address recurring issues with simpler or alternative solutions. Clarify ambiguous feedback via @ references. If no clear answer exists, state: "No definitive solution is available." If unknown, say: "I lack sufficient information. Please provide details (e.g., @app/page.tsx)." Suggest next steps (e.g., consult Next.js docs).
